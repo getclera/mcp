@@ -1,8 +1,8 @@
 {
   "name": "clera",
   "displayName": "Clera",
-  "version": "1.0.0",
-  "description": "Clera MCP for Cursor: search vetted startup candidates, request hiring introductions, or find and apply to jobs with confirmation.",
+  "version": "1.1.0",
+  "description": "Clera MCP for Cursor: search startup jobs with no sign-in, or sign in to apply with confirmation, search vetted candidates and request intros.",
   "author": {
     "name": "Clera Labs, Inc.",
     "email": "hello@getclera.com"
