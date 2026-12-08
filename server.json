@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.getclera/clera",
   "title": "Clera",
-  "description": "Find a job or hire from an AI assistant. Search startup jobs with no sign-in; sign in to apply, or to search vetted candidates and request intros.",
+  "description": "Find a job or hire from an AI assistant. Search 1.1M+ jobs with no sign-in; sign in to apply, or to search vetted candidates and request intros.",
   "version": "1.1.0",
   "websiteUrl": "https://www.getclera.com/mcp",
   "repository": {

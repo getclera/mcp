@@ -4,7 +4,7 @@
 
 Hire with agents, straight from your chat.
 
-Clera MCP connects hiring teams and job seekers to Clera through Claude, ChatGPT, Cursor, Codex, Grok and other MCP clients. Hiring teams can search vetted startup candidates, review recommended matches, request introductions and manage hiring. Candidates can find startup roles, compare matches, track applications and apply after confirming each external action.
+Clera MCP connects hiring teams and job seekers to Clera through Claude, ChatGPT, Cursor, Codex, Grok and other MCP clients. Hiring teams can search vetted startup candidates, review recommended matches, request introductions and manage hiring. Anyone can search over 1.1 million jobs with no sign-in. Candidates who sign in can compare matches, track applications and apply after confirming each external action.
 
 - **Server URL:** `https://mcp.getclera.com`
 - **Transport:** Streamable HTTP
